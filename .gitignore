@@ -1,0 +1,9 @@
+*.exe
+*.out
+a.out
+*.o
+*.dat
+*.bin
+*.csv
+.vscode/
+.DS_Store
